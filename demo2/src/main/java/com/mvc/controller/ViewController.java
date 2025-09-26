@@ -22,4 +22,10 @@ public class ViewController {
         return "forward:/testThymeleafView";
     }
 
+    @RequestMapping("/testRedirect")
+    public String testRedirect(){
+        return "redirect:/testThymeleafView";
+    }
+
+
 }
