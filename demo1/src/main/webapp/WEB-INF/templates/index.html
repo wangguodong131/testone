@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>testone</h1>
+<a th:href="@{/target}">访问target.html</a>
+<a th href="@{/}">访问index.html</a>
+<a th:action="@{/test4}"method="put"></a>
+<a th:href="@{/test5(username='admin')}"></a>
+<a th:href="@{/test6/1/admin)}"></a>
+<a th:action="@{/testServletAPI(username='admin',password=123)}"></a>
+<a th:action="@{/testparam(username='admin',password=123)}"></a>
+</body>
+</html>
