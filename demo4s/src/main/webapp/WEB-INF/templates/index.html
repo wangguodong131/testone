@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>首页</title>
+</head>
+<body>
+<form th:actino="@{/testrequestbody}" method="post">
+    <input type="text" name="name">
+    <input type="text" name="age">
+    <input type="submit" value="提交">
+</form>
+
+<form th:actino="@{/testrequestentity}" method="post">
+<input type="text" name="name">
+<input type="text" name="age">
+<input type="submit" value="提交">
+</form>
+<a th:href="@{/testreponse}">测试响应</a>
+<a th:href="@{/testuser}">测试user</a>
+<a th:href="@{/testaxios}">ajax测试</a>
+
+
+
+</body>
+</html>
